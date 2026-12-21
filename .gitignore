@@ -1,0 +1,14 @@
+# Файлы рабочего окружения
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.vs/
+.idea/
+.vscode/
+# Каталоги Unity, если оригинальный проект будет восстановлен
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
